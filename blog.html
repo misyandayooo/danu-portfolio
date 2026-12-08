@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog — DANU</title>
+<meta name="description" content="DANU のイラストのポートフォリオ">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="blog">
+<header class="header">
+  <div class="header-inner">
+    <a class="logo" href="index.html">DANU<span>.</span></a>
+    <nav class="nav">
+      <a href="index.html" data-page="works">Works</a>
+      <a href="illust.html" data-page="illust">Illust</a>
+      <a href="shop.html" data-page="shop">Shop</a>
+      <a href="blog.html" data-page="blog">Blog</a>
+      <a href="about.html" data-page="about">About</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1 class="page-title">Blog</h1>
+  <p class="lead">制作のことや日々のことを書いています。</p>
+  <div id="blog"></div>
+</main>
+<footer class="footer">
+  <p class="footer-notice">無断転載・AI学習禁止 / Do not repost or use for AI training.</p>
+  &copy; <span id="year"></span> DANU
+</footer>
+<dialog id="viewer" class="viewer">
+  <button type="button" class="viewer-close" aria-label="閉じる">&times;</button>
+  <div class="viewer-stage"></div>
+  <p class="viewer-cap"></p>
+</dialog>
+<script src="js/works.js"></script>
+<script src="js/blog.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
