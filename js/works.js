@@ -28,6 +28,9 @@ const WORKS = [
   { category: "illust", title: "Illust 13", year: "", image: "images/illust/illust-13.jpg" },
   { category: "illust", title: "Illust 14", year: "", image: "images/illust/illust-14.jpg" },
   { category: "illust", title: "Hat Room", year: "", image: "images/illust/illust-15.jpg" },
+  { category: "illust", title: "Illust 16", year: "", image: "images/illust/illust-16.jpg" },
+  { category: "illust", title: "HNY", year: "", image: "images/illust/illust-17.jpg" },
+  { category: "illust", title: "Illust 18", year: "", image: "images/illust/illust-18.jpg" },
 ];
 
 // Shop に並べる頒布物。booth に BOOTH の商品ページの URL を入れると、押した時にそこへ飛ぶ (空なら「準備中」)
